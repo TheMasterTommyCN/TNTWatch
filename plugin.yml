@@ -1,0 +1,6 @@
+name: TntWatch
+main: tntwatch.TntWatch
+version: "1.0"
+api-version: "1.21"
+author: dsh
+description: Logs player TNT minecart placement
