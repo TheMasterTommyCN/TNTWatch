@@ -14,8 +14,11 @@ CoreProtect 本身不记录 TNT 矿车的放置：数据库的实体表里只有
 ---
 ## 适用版本
 Minecraft Server 1.21.11及以上，但不能保证是否可以用到。
+
 请注意：此项目需要配合CoreProtect插件使用，没有它将无法使用。
+
 适用于Spigot和Paper两个服务器分支。
+
 不适用于基岩版（BDS）
 
 
