@@ -11,7 +11,7 @@ CoreProtect 本身不记录 TNT 矿车的放置：数据库的实体表里只有
 
 输出到Minecraft实例的 /logs/tntwatch.log，格式为 时间|类型|玩家|事件|X|Y|Z
 
----
+
 ## 适用版本
 Minecraft Server 1.21.11及以上，但不能保证是否可以用到。
 
